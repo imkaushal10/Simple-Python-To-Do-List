@@ -9,7 +9,7 @@ A simple and beginner-friendly command-line To-Do List application built in Pyth
 
 This project transforms a basic task list into a practical productivity tool with real-world features like persistent data storage and priority-based task organization. Perfect for learning Python fundamentals, file I/O, and open-source collaboration workflows.
 
-**Original Repository:** [Simple-Python-To-Do-List](https://github.com/[original-author]/Simple-Python-To-Do-List)  
+**Original Repository:** [Simple-Python-To-Do-List](https://github.com/Babecake/Simple-Python-To-Do-List)  
 **Enhanced Version:** [imkaushal10/Simple-Python-To-Do-List](https://github.com/imkaushal10/Simple-Python-To-Do-List)
 
 ## ✨ Features
